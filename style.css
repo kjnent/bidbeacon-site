@@ -157,3 +157,9 @@ a.tile.is-empty:hover,a.tile.is-empty:focus{transform:scale(1.08);background:#df
 .pref-item small{display:block;color:var(--muted);font-weight:400;font-size:13px}
 .pref-error{color:#b3261e;font-weight:600;margin:0 0 12px}
 .pref-note{font-size:13px;color:var(--muted);margin:14px 0 0}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:20px}.vs>div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.vs h3{margin:0 0 10px}.vs ul{margin:0;padding-left:20px}.vs li{margin:6px 0}.vs .us{border:2px solid var(--blue)}
+@media(max-width:760px){.vs{grid-template-columns:1fr}}
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}.terms div{background:var(--bg);border-radius:12px;padding:14px 16px;font-size:14.5px}
+@media(max-width:760px){.terms{grid-template-columns:1fr}}
+.examples .mock-card p{margin:2px 0 0}
