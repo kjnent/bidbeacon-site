@@ -186,3 +186,5 @@ a.tile.is-empty:hover,a.tile.is-empty:focus{transform:scale(1.08);background:#df
 .p-new{color:#fff;background:var(--blue)}.dn-new{border-left:4px solid var(--blue)}
 .dn-meta5{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:760px){.dn-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.dn-meta5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.nav{gap:8px;min-width:0}.site-header .nav .btn.sm{white-space:normal;text-align:center;justify-content:center;line-height:1.15;padding:6px 8px;font-size:12px;max-width:112px}.brand{white-space:nowrap}}
+@media(max-width:360px){.btn{white-space:normal;text-align:center;justify-content:center;max-width:100%}.plan{min-width:0}}
